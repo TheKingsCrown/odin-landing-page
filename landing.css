@@ -1,9 +1,9 @@
 * {
     box-sizing: border-box;
-    border: 1px solid red;
 }
 
 body {
+    margin: 0;
     font-family: "Roboto", sans-serif;
     display: flex;
     flex-direction: column;
@@ -145,4 +145,9 @@ body > div {
 
 .section-five {
     background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    color: #E5E7EB;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
