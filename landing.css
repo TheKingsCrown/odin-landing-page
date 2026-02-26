@@ -60,6 +60,10 @@ body > div {
     background-color: #FFFFFF;
     text-align: center;
     color: #1F2937;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
 }
 
 .section-two h1 {
