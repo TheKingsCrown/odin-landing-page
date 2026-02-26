@@ -1,36 +1,20 @@
+* {
+    border: 1px solid red
+}
+
 body {
+    font-family: "Roboto", sans-serif;
     display: flex;
     flex-direction: column;
 }
 
+body > div {
+    padding-left: 300px;
+    padding-right: 300px;
+}
+
 .section-one {
     background-color: #1F2937;
-    padding-left: 200px;
-    padding-right: 200px;
-}
-
-.section-two {
-    background-color: #FFFFFF;
-    padding-left: 200px;
-    padding-right: 200px;
-}
-
-.section-three {
-    background-color: #E5E7EB;
-    padding-left: 200px;
-    padding-right: 200px;
-}
-
-.section-four {
-    background-color: #FFFFFF;
-    padding-left: 200px;
-    padding-right: 200px;
-}
-
-.section-five {
-    background-color: #1F2937;
-    padding-left: 200px;
-    padding-right: 200px;
 }
 
 .navbar {
@@ -38,12 +22,48 @@ body {
     justify-content: space-between;
 }
 
+.navbar h3 {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
 .links {
     display: flex;
-    justify-content: space-evenly;
+    gap: 20px;
+    font-size: 18px;
+    color: #E5E7EB;
 }
 
 .hero {
+    padding-top: 50px;
+    padding-bottom: 50px;
     display: flex;
-    justify-content: center;
+    align-content: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #F9FAF8;
+
+}
+
+.hero p {
+    font-size: 18px;
+    color: #E5E7EB
+}
+
+.section-two {
+    background-color: #FFFFFF;
+}
+
+.section-three {
+    background-color: #E5E7EB;
+}
+
+.section-four {
+    background-color: #FFFFFF;
+}
+
+.section-five {
+    background-color: #1F2937;
 }
