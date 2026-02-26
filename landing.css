@@ -1,21 +1,31 @@
 .section-one {
     background-color: #1F2937;
+    padding-left: 200px;
+    padding-right: 200px;
 }
 
 .section-two {
     background-color: #FFFFFF;
+    padding-left: 200px;
+    padding-right: 200px;
 }
 
 .section-three {
     background-color: #E5E7EB;
+    padding-left: 200px;
+    padding-right: 200px;
 }
 
 .section-four {
     background-color: #FFFFFF;
+    padding-left: 200px;
+    padding-right: 200px;
 }
 
 .section-five {
     background-color: #1F2937;
+    padding-left: 200px;
+    padding-right: 200px;
 }
 
 .navbar {
@@ -26,4 +36,9 @@
 .links {
     display: flex;
     justify-content: space-evenly;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
 }
