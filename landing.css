@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: "Roboto", sans-serif;
     display: flex;
@@ -10,6 +14,8 @@ body > div {
 }
 
 .section-one {
+    height: 500px;
+    flex: auto;
     background-color: #1F2937;
 }
 
@@ -49,14 +55,45 @@ body > div {
 }
 
 .section-two {
+    height: 500px;
+    flex: auto;
     background-color: #FFFFFF;
+    text-align: center;
+    color: #1F2937;
+}
+
+.section-two h1 {
+    font-size: 36px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-evenly;
+    justify-items: center;
+    font-size: 18px;
+}
+
+.info > div {
+    width: 200px;
+    flex: 0 1 auto;
+}
+
+.illustration {
+    width: 200px;
+    height: 200px;
+    border: 6px solid #3882F6;
+    border-radius: 15px;
 }
 
 .section-three {
+    height: 500px;
+    flex: auto;
     background-color: #E5E7EB;
 }
 
 .section-four {
+    height: 500px;
+    flex: auto;
     background-color: #FFFFFF;
 }
 
